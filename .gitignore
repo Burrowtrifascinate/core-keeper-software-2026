@@ -1,0 +1,7 @@
+# paur-72fc93
+*.log
+obj/
+*.out
+*.luac
+.DS_Store
+# jnxm-538e
