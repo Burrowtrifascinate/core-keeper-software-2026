@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <AssemblyName>core-keeper-software-2026</AssemblyName>
+  </PropertyGroup>
+</Project>
+# y6tw-8243
