@@ -1,0 +1,15 @@
+{
+  "build": "paur-72fc93",
+  "stack": [
+    "csharp",
+    "lua",
+    "bash"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 261,
+  "rev": "pwgy-a55b"
+}
